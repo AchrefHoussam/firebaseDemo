@@ -28,6 +28,6 @@
         android:text="Go Back"
         android:id="@+id/login"
         android:layout_marginTop="100dp"
-        android:layout_below="@+id/register"
+        android:layout_below="@+id/add"
         />
 </RelativeLayout>
