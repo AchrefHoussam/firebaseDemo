@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".RegisterActivity">
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/loginMail"
+        android:textSize="36dp"
+        android:layout_margin="10dp"
+        android:text="your mail">
+    </EditText>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/loginPass"
+        android:layout_below="@id/loginMail"
+        android:text="your password"
+        android:layout_margin="10dp"
+        android:textSize="36dp"
+        android:inputType="textPassword">
+    </EditText>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/loginPass"
+        android:id="@+id/loginButton"
+        android:text="LOGIN"
+        android:textSize="36dp">
+    </Button>
+
+</RelativeLayout>
